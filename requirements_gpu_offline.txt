@@ -1,0 +1,11 @@
+paddlepaddle-gpu==2.6.0.post118
+paddleocr==2.7.0
+easyocr==1.7.1
+torch==2.2.2+cu118
+torchvision==0.17.2+cu118
+torchaudio==2.2.2+cu118
+gradio>=4.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+

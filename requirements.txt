@@ -1,0 +1,32 @@
+# PaddlePaddle - 自動 GPU/CPU 切換
+# 注意：如果 Python 3.14 安裝失敗，請參考 INSTALL_GUIDE.md
+# 建議使用 Python 3.11 或 3.12，或使用國內鏡像源安裝
+#
+# 【重要】打包說明：
+# 為了創建一個可攜包適用所有電腦（自動 GPU/CPU 切換），
+# 打包時應使用 GPU 版本的 PaddlePaddle。
+#
+# GPU 版本的優點：
+# - 有 GPU 時自動使用 GPU 加速（速度提升 5-10 倍）
+# - 沒有 GPU 時自動回退到 CPU 運行（完全兼容）
+# - 一個可攜包適用所有電腦，無需分別打包
+#
+# 打包前準備（使用 build_with_gpu.bat 會自動處理）：
+# 1. 卸載現有版本：pip uninstall paddlepaddle paddlepaddle-gpu -y
+# 2. 安裝 GPU 版本：pip install paddlepaddle-gpu==3.0.0 -i https://pypi.tuna.tsinghua.edu.cn/simple
+#    注意：PaddleOCR 3.3.2 需要 PaddlePaddle 3.0+
+#
+# 開發環境使用：
+# - 如果有 GPU：安裝 GPU 版本以獲得最佳性能
+# - 如果沒有 GPU：可以安裝 CPU 版本（但打包時建議使用 GPU 版本）
+#
+# 預設安裝 CPU 版本（開發環境兼容性），打包時請使用 GPU 版本
+paddlepaddle
+paddleocr>=2.7.0
+gradio>=4.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+# EasyOCR - 用於 CRAFT 文字檢測（混合方案：CRAFT 檢測 + PaddleOCR 識別）
+easyocr>=1.7.0
+
